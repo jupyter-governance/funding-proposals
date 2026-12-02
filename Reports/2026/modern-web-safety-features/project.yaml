@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../project.schema.json
+title: Modernizing the Jupyter UI Toolkit
+proposal_issue: https://github.com/jupyter-governance/funding-proposals/issues/89
+status: In Progress
+funding_round: "2026"
+reports: "*-report.md"
