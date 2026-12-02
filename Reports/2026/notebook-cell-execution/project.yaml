@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../project.schema.json
+title: Kernel-Side Memory and CPU Usage for Notebook Cell Execution
+proposal_issue: https://github.com/jupyter-governance/funding-proposals/issues/71
+status: In Progress
+funding_round: "2026"
+reports: "*-report.md"
