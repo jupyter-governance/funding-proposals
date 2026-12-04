@@ -19,7 +19,7 @@ project:
       children:
         - pattern: projects/2026/*.md
 site:
-  template: book-theme
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
   options:
     # URLs mirror the folder structure (/projects/<round>/<project>/) so
     # page URLs are permanent by construction.
